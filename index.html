@@ -1,24 +1,25 @@
 <!DOCTYPE html>
-<html lang="en-US">
-    
+<html lang="es">
 
-    
+<head>
+    <!-- Global site tag (gtag.js) - Tag de Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T9JFJJ3XZ7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-T9JFJJ3XZ7');
+    </script>
 
-<head> <!-- Global site tag (gtag.js) - Tag de Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-T9JFJJ3XZ7"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-T9JFJJ3XZ7');
-</script>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>ALLAN MEDINA</title>
-    <meta name="description" content="MEDINA PORTAFOLIO">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <link rel="shortcut icon" type="image/x-icon" href="https://scontent.fsap2-1.fna.fbcdn.net/v/t39.30808-6/223806390_852107555431147_7944979056216250271_n.jpg?_nc_cat=107&ccb=1-4&_nc_sid=09cbfe&_nc_eui2=AeGBla2iIJB6XHpvE75ckFh7LWyejjjsBt0tbJ6OOOwG3RB7X-_IfkwxdCSDwAw36A4pCr4V-s57j7vYC3cygJ0x&_nc_ohc=E--YVPkzwx0AX9uT1q1&_nc_ht=scontent.fsap2-1.fna&oh=317951f395b2a7a1d4d7432b9f67ddb4&oe=6116D646">
-      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Allan Medina | Desarrollador Web y Soluciones Tecnológicas</title>
+    <meta name="description" content="Portafolio de Allan Medina: desarrollo web, implementación de sistemas de facturación, cámaras de seguridad CCTV y soporte técnico en Honduras. AM SISTEMAS.">
+    <meta name="theme-color" content="#e0e5ec">
+    <meta property="og:title" content="Allan Medina | Desarrollador Web">
+    <meta property="og:description" content="Desarrollo web, sistemas de facturación, CCTV y soporte técnico. AM SISTEMAS.">
+    <meta property="og:image" content="images/PicsArt_04-01-01.23.55.png">
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
     <!-- STYLESHEETS -->
     <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" media="all">
@@ -28,27 +29,23 @@
     <link rel="stylesheet" href="css/animate.css" type="text/css" media="all">
     <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" media="all">
     <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
-
-
-
+    <link rel="stylesheet" href="css/neumorph.css" type="text/css" media="all">
 </head>
 
 <body>
-    
+
     <!-- mobile header -->
     <header class="mobile-header-1 light">
-        <div class="container">
+        <div class="container d-flex align-items-center">
             <!-- menu icon -->
-            <div class="menu-icon d-inline-flex mr-4">
-                <button>
-				<span></span>
-			</button>
+            <div class="menu-icon d-inline-flex mr-3">
+                <button aria-label="Abrir menú">
+                    <span></span>
+                </button>
             </div>
-            <!-- logo image -->
+            <!-- logo -->
             <div class="site-logo">
-                <a href="index.html">
-                    <img src="doc/logo portafolio.png"/>Servicios
-                </a>
+                <a href="#home">Allan <strong>Medina</strong></a>
             </div>
         </div>
     </header>
@@ -56,11 +53,10 @@
     <!-- PC header -->
     <header class="desktop-header-1 light d-flex align-items-start flex-column">
 
-        <!-- logo imagen -->
+        <!-- logo -->
         <div class="site-logo">
-            <a href="index.html">
-                <center><img src="images/medina.gif"
-                        alt="ALLAN" /></center>
+            <a href="#home">
+                <img src="images/medina.gif" alt="Allan Medina" />
             </a>
         </div>
 
@@ -68,17 +64,17 @@
         <nav>
             <ul class="vertical-menu scrollspy">
                 <li class="active"><a href="#home"><i class="icon-home"></i>Inicio</a></li>
-                <li><a href="#about"><i class="icon-user-following"></i>Acerca de mi</a></li>
+                <li><a href="#about"><i class="icon-user-following"></i>Acerca de mí</a></li>
                 <li><a href="#services"><i class="icon-briefcase"></i>Mis servicios</a></li>
                 <li><a href="#experience"><i class="icon-graduation"></i>Experiencia</a></li>
                 <li><a href="#works"><i class="icon-layers"></i>Proyectos</a></li>
-                <li><a href="#contact"><i class="icon-bubbles"></i>Mi Contacto</a></li>
+                <li><a href="#contact"><i class="icon-bubbles"></i>Contacto</a></li>
             </ul>
         </nav>
 
-        <!-- site footer -->
-
-
+        <div class="footer">
+            <span class="copyright">&copy; <span class="js-year">2025</span> AM SISTEMAS</span>
+        </div>
     </header>
 
     <!-- main layout -->
@@ -88,307 +84,251 @@
         <section id="home" class="home d-flex light align-items-center">
             <div class="container">
 
-                <!-- intro -->
                 <div class="intro">
-                    <!-- avatar image -->
-                    <img src="images/PicsArt_04-01-01.23.55.png" alt="FOTO ALLAN" class="mb-4" />
+                    <!-- avatar -->
+                    <div class="neu-avatar mb-4">
+                        <img src="images/PicsArt_04-01-01.23.55.png" alt="Foto de Allan Medina" />
+                    </div>
 
-                    <!-- info -->
                     <h1 class="mb-2 mt-0">Allan Medina</h1>
-                    <span>Soy un <span class="text-rotating">Desarrollador Web y, Instalador de sistemas contables </span></span> 
-			
-			
-		<div class="spacer" data-height="20"></div>
-			
-		<!-- social icons -->
-			<ul class="price-item bg-white rounded shadow-dark social-icons light list-inline mb-0 mt-0.5">
-				<li class="list-inline-item"><a href="https://facebook.com/allanmedina123"><i class="fab fa-facebook fa-lg"></i></a></li>
-				<li class="list-inline-item"><a href="https://www.linkedin.com/in/medina369allan/"><i class="fab fa-linkedin fa-lg"></i></a></li>
-				<li class="list-inline-item"><a href="https://github.com/Medinaallan"><i class="fab fa-github fa-lg"></i></a></li>
-				<li class="list-inline-item"><a href="https://codepen.io/allan-medina"><i class="fab fa-codepen fa-lg"></i></a></li>
-			</ul>
-			<div class="mt-3">
-                              <a href="#about" class="btn btn-link">Deslice abajo</a>
-                        </div>
-			 
-                </div>
+                    <p class="intro-role">Soy <span class="text-rotating">Desarrollador Web, Implementador de sistemas de facturación, Técnico en soporte y CCTV</span></p>
 
-                   </div>
-        
-                    
+                    <!-- social icons -->
+                    <ul class="social-icons neu-social list-inline mb-0">
+                        <li class="list-inline-item"><a href="https://facebook.com/allanmedina123" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li class="list-inline-item"><a href="https://www.linkedin.com/in/medina369allan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li class="list-inline-item"><a href="https://github.com/Medinaallan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                        <li class="list-inline-item"><a href="https://codepen.io/allan-medina" target="_blank" rel="noopener" aria-label="CodePen"><i class="fab fa-codepen"></i></a></li>
                     </ul>
 
-                    
-                
-                <br>
-                   
-                    
-                        
-                       
-                
-
-                <!-- scroll -->
-                <div class="scroll-down light">
-                    <a href="#about" class="mouse-wrapper">
-                        <span class="mouse">
-						<span class="wheel"></span>
-                        </span>
-                    </a>
+                    <div class="intro-actions">
+                        <a href="#contact" class="btn btn-default">Contáctame</a>
+                        <a href="#about" class="btn btn-neu">Conóceme</a>
+                    </div>
                 </div>
-		    
-		
 
-                
+            </div>
 
+            <!-- scroll -->
+            <div class="scroll-down light">
+                <a href="#about" class="mouse-wrapper" aria-label="Deslizar hacia abajo">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
         </section>
 
         <!-- section about -->
         <section id="about">
-
             <div class="container">
 
-                <!-- section title -->
-                <h2 class="section-title wow fadeInUp" >Acerca de mi</h2>
+                <h2 class="section-title wow fadeInUp">Acerca de mí</h2>
 
                 <div class="spacer" data-height="60"></div>
 
-                <div class="row">
+                <div class="row align-items-center">
 
                     <div class="col-md-3">
-                        <div class="text-center text-md-left">
-                            <!-- avatar image -->
-                            <img src="images/PicsArt_04-01-01.23.55.png" alt="Bolby" />
+                        <div class="text-center">
+                            <div class="neu-avatar neu-avatar-sm">
+                                <img src="images/PicsArt_04-01-01.23.55.png" alt="Allan Medina" />
+                            </div>
                         </div>
                         <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                     </div>
 
-                    <div class="col-md-9 triangle-left-md triangle-top-sm">
+                    <div class="col-md-9">
                         <div class="rounded bg-white shadow-dark padding-30">
                             <div class="row">
                                 <div class="col-md-6">
-                                    <!-- about text -->
-                                    <p>Mi nombre es Allan, tengo 22 años y soy un apasionado de la informática, la programación y la instalación de sistemas de facturación. Soy originario de Honduras. Además, me dedico a la reparación y mantenimiento de PC`s, laptops y Servidores. </p>
+                                    <p>Mi nombre es Allan, tengo 22 años y soy un apasionado de la informática, la programación y la instalación de sistemas de facturación. Soy originario de Honduras. Además, me dedico a la reparación y mantenimiento de PC's, laptops y servidores.</p>
                                     <div class="mt-3">
-                                        <a download href="doc/FICHA_ALLAN.pdf" class="btn btn-default">Descargar Ficha Técnica </a>
+                                        <a download href="doc/FICHA_ALLAN.pdf" class="btn btn-default"><i class="fas fa-download mr-2"></i>Descargar ficha técnica</a>
                                     </div>
                                     <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                                 </div>
                                 <div class="col-md-6">
-                                    <!-- skill item -->
                                     <div class="skill-item">
                                         <div class="skill-info clearfix">
                                             <h4 class="float-left mb-3 mt-0">HTML/CSS</h4>
                                             <span class="float-right">Intermedio/Avanzado</span>
                                         </div>
                                         <div class="progress">
-                                            <div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" data-color="#FFD15C">
-                                            </div>
-                                        </div>
-                                        <div class="spacer" data-height="20"></div>
-                                    </div>
-                                    
-                                    <div class="skill-item">
-                                        <div class="skill-info clearfix">
-                                            <h4 class="float-left mb-3 mt-0">Javascript</h4>
-                                            <span class="float-right">Intermedio</span>
-                                        </div>
-                                        <div class="progress">
-                                            <div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-color="#7D80AB">
-                                            </div>
+                                            <div class="progress-bar data-background" role="progressbar" aria-label="HTML/CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" data-color="#FFD15C"></div>
                                         </div>
                                         <div class="spacer" data-height="20"></div>
                                     </div>
 
-                                    <!-- skill item -->
+                                    <div class="skill-item">
+                                        <div class="skill-info clearfix">
+                                            <h4 class="float-left mb-3 mt-0">JavaScript</h4>
+                                            <span class="float-right">Intermedio</span>
+                                        </div>
+                                        <div class="progress">
+                                            <div class="progress-bar data-background" role="progressbar" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-color="#7D80AB"></div>
+                                        </div>
+                                        <div class="spacer" data-height="20"></div>
+                                    </div>
+
                                     <div class="skill-item">
                                         <div class="skill-info clearfix">
                                             <h4 class="float-left mb-3 mt-0">UI/UX Design</h4>
                                             <span class="float-right">Avanzado</span>
                                         </div>
                                         <div class="progress">
-                                            <div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" data-color="#FF4C60">
-                                            </div>
-                                        </div>
-                                        <div class="spacer" data-height="20"></div>
-                                    </div>
-					
-				    <div class="skill-item">
-                                        <div class="skill-info clearfix">
-                                            <h4 class="float-left mb-3 mt-0">Wordpress</h4>
-                                            <span class="float-right">Intermedio</span>
-                                        </div>
-                                        <div class="progress">
-                                            <div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" data-color="#488CBB">
-                                            </div>
+                                            <div class="progress-bar data-background" role="progressbar" aria-label="UI/UX Design" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80" data-color="#FF4C60"></div>
                                         </div>
                                         <div class="spacer" data-height="20"></div>
                                     </div>
 
-                                    <!-- skill item -->
+                                    <div class="skill-item">
+                                        <div class="skill-info clearfix">
+                                            <h4 class="float-left mb-3 mt-0">WordPress</h4>
+                                            <span class="float-right">Intermedio</span>
+                                        </div>
+                                        <div class="progress">
+                                            <div class="progress-bar data-background" role="progressbar" aria-label="WordPress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" data-color="#488CBB"></div>
+                                        </div>
+                                        <div class="spacer" data-height="20"></div>
+                                    </div>
+
                                     <div class="skill-item">
                                         <div class="skill-info clearfix">
                                             <h4 class="float-left mb-3 mt-0">PHP</h4>
-                                            <span class="float-right">Basico</span>
+                                            <span class="float-right">Básico</span>
                                         </div>
                                         <div class="progress">
-                                            <div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" data-color="#6C6CE5">
-                                            </div>
+                                            <div class="progress-bar data-background" role="progressbar" aria-label="PHP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" data-color="#6C6CE5"></div>
                                         </div>
                                     </div>
-                                    
                                 </div>
                             </div>
                         </div>
                     </div>
 
                 </div>
-                <!-- row end -->
 
-                <div class="spacer" data-height="70"></div>
+                <div class="spacer" data-height="60"></div>
 
-                <div class="row">
-
-                    <div class="col-md-3 col-sm-6">
-                        <!-- fact item -->
-                        <div class="fact-item">
+                <!-- facts -->
+                <div class="row justify-content-center">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="fact-item neu-fact">
                             <span class="icon icon-fire"></span>
                             <div class="details">
                                 <h3 class="mb-0 mt-0 number"><em class="count">11</em></h3>
                                 <p class="mb-0">Proyectos</p>
                             </div>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
+                        <div class="spacer d-md-none" data-height="24"></div>
                     </div>
-
-                    <div class="col-md-3 col-sm-6">
-                        <!-- fact item -->
-                        <div class="fact-item">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="fact-item neu-fact">
                             <span class="icon icon-cup"></span>
                             <div class="details">
                                 <h3 class="mb-0 mt-0 number"><em class="count">400</em></h3>
-                                <p class="mb-0">Tazas de cafe </p>
+                                <p class="mb-0">Tazas de café</p>
                             </div>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
+                        <div class="spacer d-md-none" data-height="24"></div>
                     </div>
-
-                    <div class="col-md-3 col-sm-6">
-                        <!-- fact item -->
-                        <div class="fact-item">
-                            <span class="icon icon-people"></span>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="fact-item neu-fact">
+                            <span class="icon icon-badge"></span>
                             <div class="details">
                                 <h3 class="mb-0 mt-0 number"><em class="count">6</em></h3>
-                                <p class="mb-0">Años en Desarrollo </p>
+                                <p class="mb-0">Años en desarrollo</p>
                             </div>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                     </div>
-
                 </div>
 
             </div>
-
         </section>
-        
-        <!-- section Works -->
-        <section id="services">
 
+        <!-- section entrepreneurship -->
+        <section id="business">
             <div class="container">
 
-                <!-- section title -->
-                <h2 class="section-title wow fadeInUp">Mi Emprendimiento</h2>
-                <h4 class="mt-5 text-center">AM SISTEMAS</h3>
+                <h2 class="section-title wow fadeInUp">Mi emprendimiento</h2>
 
-                
+                <div class="spacer" data-height="60"></div>
 
-                <div class="price-item bg-white rounded shadow-dark social-icons light list-inline mb-0 mt-0.5">
-
-
-                    <div class="" data-wow-delay="0.2s">
-                        <!-- service box -->
-                        <div class="text-center">
-                            <img width="230px" src="images/am-sistemas.png" alt="cms" />
-                            <h6 class="mb-3 mt-0">Soluciones Tecnologicas</h6>
-                            <p class="mb-0">Brindando soluciones en desarrollo web, implementación de sistemas de facturación, instalación de camaras de seguridad CCTV y soporte técnico en equipos de cómputo y servidores. Ofreciendo servicios tecnológicos personalizados para optimizar la gestión de negocios.</p>
-                            <div class="spacer" data-height="40"></div>
-                            
+                <div class="rounded bg-white shadow-dark padding-30 business-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-4 text-center">
+                            <div class="neu-inset business-logo">
+                                <img src="images/am-sistemas.png" alt="Logo AM SISTEMAS" />
+                            </div>
+                            <div class="spacer d-md-none" data-height="24"></div>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
+                        <div class="col-md-8">
+                            <span class="neu-chip">Soluciones tecnológicas</span>
+                            <h3 class="mt-3 mb-3">AM SISTEMAS</h3>
+                            <p class="mb-0">Brindando soluciones en desarrollo web, implementación de sistemas de facturación, instalación de cámaras de seguridad CCTV y soporte técnico en equipos de cómputo y servidores. Ofreciendo servicios tecnológicos personalizados para optimizar la gestión de negocios.</p>
+                        </div>
                     </div>
-                    
-
                 </div>
 
             </div>
-
         </section>
 
         <!-- section services -->
         <section id="services">
-
             <div class="container">
 
-                <!-- section title -->
                 <h2 class="section-title wow fadeInUp">Mis servicios</h2>
 
                 <div class="spacer" data-height="60"></div>
 
                 <div class="row">
 
-                    <div class="col-md-4">
-                        <!-- service box -->
-                        <div class="service-box rounded data-background padding-30 text-center text-light shadow-blue" data-color="#6C6CE5">
-                            <img width="230px" src="images/a2softway.png" alt="cms" />
-                            <h4 class="mb-3 mt-0">Implementacion de puntos de venta</h3>
-                            <p class="mb-0">Mantenga la administracion controlada de su Restaurante/ Supermercado/ Punto de conveniencia/ y tiendas en general.</p>
+                    <div class="col-lg-3 col-sm-6 d-flex">
+                        <div class="service-box neu-service rounded padding-30 text-center" style="--accent:#6C6CE5">
+                            <div class="service-icon"><img src="images/a2softway.png" alt="" /></div>
+                            <h3 class="mb-3 mt-0">Puntos de venta</h3>
+                            <p class="mb-0">Mantenga la administración controlada de su restaurante, supermercado, tienda de conveniencia y negocios en general.</p>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                     </div>
 
-                    <div class="col-md-4" data-wow-delay="0.2s">
-                        <!-- service box -->
-                        <div class="service-box rounded data-background padding-30 text-center shadow-yellow" data-color="#F9D74C">
-                            <img width="230px" src="images/web.png" alt="cms" />
-                            <h3 class="mb-3 mt-0">Desarrollo Web</h3>
-                            <p class="mb-0">Desde landing pages (paginas informativas), hasta tiendas virtuales.</p>
+                    <div class="col-lg-3 col-sm-6 d-flex">
+                        <div class="service-box neu-service rounded padding-30 text-center" style="--accent:#F2B705">
+                            <div class="service-icon"><img src="images/web.png" alt="" /></div>
+                            <h3 class="mb-3 mt-0">Desarrollo web</h3>
+                            <p class="mb-0">Desde landing pages (páginas informativas) hasta tiendas virtuales.</p>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                     </div>
 
-                    <div class="col-md-4" data-wow-delay="0.4s">
-                        <!-- service box -->
-                        <div class="service-box rounded data-background padding-30 text-center text-light shadow-pink" data-color="#F97B8B">
-                            <img width="230px" src="images/cams.png" alt="cms" />
-                            <h3 class="mb-3 mt-0">Instalacion de Camaras de seguridad CCTV</h3>
-                            <p class="mb-0">Mantengase al tanto de lo que sucede en su negocio /oficina/ hogar desde cualquier lugar mediante la video vigilancia, a un bajo costo.</p>
+                    <div class="col-lg-3 col-sm-6 d-flex">
+                        <div class="service-box neu-service rounded padding-30 text-center" style="--accent:#F97B8B">
+                            <div class="service-icon"><img src="images/cams.png" alt="" /></div>
+                            <h3 class="mb-3 mt-0">Cámaras CCTV</h3>
+                            <p class="mb-0">Manténgase al tanto de lo que sucede en su negocio, oficina u hogar desde cualquier lugar mediante videovigilancia, a bajo costo.</p>
                         </div>
-                    <br>
-                    
-                
-                    <div class="service-box rounded data-background padding-30 text-center text-light shadow-blue" data-color="#7D80AB">
-                            <img src="images/mantenimiento.svg" width="115px" height="125px" alt="Main" />
-                            <h3 class="mb-3 mt-0">Servicio Técnico </h3>
-                            <p class="mb-0">Reparaciones, Mantenimientos preventivos y correctivos de computadoras tanto PC´s como Laptops.</p>
+                    </div>
+
+                    <div class="col-lg-3 col-sm-6 d-flex">
+                        <div class="service-box neu-service rounded padding-30 text-center" style="--accent:#7D80AB">
+                            <div class="service-icon"><img src="images/mantenimiento.svg" alt="" /></div>
+                            <h3 class="mb-3 mt-0">Servicio técnico</h3>
+                            <p class="mb-0">Reparaciones y mantenimientos preventivos y correctivos de computadoras, tanto PC's como laptops.</p>
                         </div>
-                        <div class="spacer d-md-none d-lg-none" data-height="30"></div>
                     </div>
 
                 </div>
 
-                <div class="mt-5 text-center">
-                    <p class="mb-0">Busca un trabajo personalizado? <a href="#contact">Click aqui</a> Contacteme 👋</p>
+                <div class="mt-4 text-center">
+                    <p class="mb-0">¿Busca un trabajo personalizado? <a href="#contact">Contácteme aquí</a> 👋</p>
                 </div>
 
             </div>
-
         </section>
 
         <!-- section experience -->
         <section id="experience">
-
             <div class="container">
 
-                <!-- section title -->
                 <h2 class="section-title wow fadeInUp">Experiencia</h2>
 
                 <div class="spacer" data-height="60"></div>
@@ -396,265 +336,194 @@
                 <div class="row">
 
                     <div class="col-md-6">
-
-                        <!-- timeline wrapper -->
                         <div class="timeline edu bg-white rounded shadow-dark padding-30 overflow-hidden">
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp">
                                 <div class="content">
                                     <span class="time">2023 - Presente</span>
-                                    <h3 class="title">Expandiendo Experiencia en instalaciones</h3>
-                                    <p>Instalando puntos de venta (hardware/software) asi como su correcta implementacion segun las normativas del SAR... Tambien instalacion de camaras de seguridad a distintos negocios de la localidad.</p>
+                                    <h3 class="title">Expandiendo experiencia en instalaciones</h3>
+                                    <p>Instalando puntos de venta (hardware/software), así como su correcta implementación según las normativas del SAR. También instalación de cámaras de seguridad en distintos negocios de la localidad.</p>
                                 </div>
                             </div>
-			<!-- timeline item -->
                             <div class="timeline-container wow fadeInUp">
                                 <div class="content">
                                     <span class="time">2022</span>
                                     <h3 class="title">Expandiendo mis conocimientos y experiencia</h3>
-                                    <p>Dando continuidad a mis servicios ofrecidos, asimismo aprendiendo más sobre nuevas tecnologías para el desarrollo de software.</p>
+                                    <p>Dando continuidad a mis servicios ofrecidos y aprendiendo más sobre nuevas tecnologías para el desarrollo de software.</p>
                                 </div>
                             </div>
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp">
                                 <div class="content">
                                     <span class="time">2021</span>
-                                    <h3 class="title">Iniciando Mi Idea de negocio</h3>
-                                    <p>Utilizando nuevas tecnologias aprendidas, creando y diseñando</p>
+                                    <h3 class="title">Iniciando mi idea de negocio</h3>
+                                    <p>Utilizando nuevas tecnologías aprendidas, creando y diseñando.</p>
                                 </div>
                             </div>
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
                                 <div class="content">
                                     <span class="time">2019 - 2020</span>
                                     <h3 class="title">Elaboración de proyectos</h3>
-                                    <p>Creando proyectos de practica personal.</p>
+                                    <p>Creando proyectos de práctica personal.</p>
                                 </div>
                             </div>
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp" data-wow-delay="0.4s">
                                 <div class="content">
                                     <span class="time">Oct. 2018</span>
-                                    <h3 class="title">Empiezo a entrar al mundo de la programacion</h3>
-                                    <p>Estudiando los diagramas de flujo leyendo libros De C++.</p>
+                                    <h3 class="title">Empiezo a entrar al mundo de la programación</h3>
+                                    <p>Estudiando diagramas de flujo y leyendo libros de C++.</p>
                                 </div>
                             </div>
-
-                            <!-- main line -->
                             <span class="line"></span>
-
                         </div>
-
                     </div>
 
                     <div class="col-md-6">
-
-                        <!-- responsive spacer -->
                         <div class="spacer d-md-none d-lg-none" data-height="30"></div>
-
-                        <!-- timeline wrapper -->
                         <div class="timeline exp bg-white rounded shadow-dark padding-30 overflow-hidden">
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp">
                                 <div class="content">
                                     <span class="time">2020</span>
-                                    <h3 class="title">Creando un proyecto de PRACTICA EMPRESARIAL</h3>
-                                    <p>Desarrollando un sitio donde se expusieron diferentes empresas individuales de mi grado (Bachiller en Administracion de Empresas) como requisito de graduación.</p>
+                                    <h3 class="title">Proyecto de práctica empresarial</h3>
+                                    <p>Desarrollando un sitio donde se expusieron diferentes empresas individuales de mi grado (Bachiller en Administración de Empresas) como requisito de graduación.</p>
                                 </div>
                             </div>
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
                                 <div class="content">
-                                    <span class="time">2019-2020</span>
+                                    <span class="time">2019 - 2020</span>
                                     <h3 class="title">Nuevos conocimientos</h3>
-                                    <p>Aprendiendo las bases del desarrollo web tanto en front-end y un poco de Back-end.</p>
+                                    <p>Aprendiendo las bases del desarrollo web, tanto front-end como un poco de back-end.</p>
                                 </div>
                             </div>
-
-                            <!-- timeline item -->
                             <div class="timeline-container wow fadeInUp" data-wow-delay="0.4s">
                                 <div class="content">
                                     <span class="time">2018</span>
-                                    <h3 class="title">Mi Primer Hola Mundo</h3>
-                                    <p>Cree mi primer hola mundo en el lenguaje C++, fue glorioso.</p>
+                                    <h3 class="title">Mi primer Hola Mundo</h3>
+                                    <p>Creé mi primer Hola Mundo en el lenguaje C++. Fue glorioso.</p>
                                 </div>
                             </div>
-
-                            <!-- main line -->
                             <span class="line"></span>
-
                         </div>
-
                     </div>
 
                 </div>
 
             </div>
-
-            
-
         </section>
 
-        
+        <!-- section projects -->
+        <section id="works">
+            <div class="container">
 
-        <!-- section prices -->
-        <section id="prices">
-
-        
-            <div style='text-align:center'class="container">
-
-                <!-- section title -->
-                <h2 class="section-title wow fadeIn">Algunos de mis proyectos personales.
-                
-            <div style='text-align:center'class="container">
-               
-                <h4> /h3>
+                <h2 class="section-title wow fadeInUp">Proyectos personales</h2>
 
                 <div class="spacer" data-height="60"></div>
 
                 <div class="row">
-
-                    <div class="col-md-4 pl-md-0 mt-md-4 mt-0">
-                        <!-- price item -->
-                        <div class="price-item bg-white rounded shadow-dark text-center">
-                            <img src="images/credit-card.png" width="130px" height="130px" alt="Regular" />
-                            <h2 class="plan">Credit Card Form
-			<br>
-                            <a href="https://codepen.io/allan-medina/full/XWNmWXq" class="btn btn-default">Visitar</a>
+                    <div class="col-md-4 d-flex">
+                        <div class="price-item neu-project bg-white rounded shadow-dark text-center">
+                            <div class="neu-inset project-thumb"><img src="images/credit-card.png" alt="" /></div>
+                            <h3 class="plan">Credit Card Form</h3>
+                            <a href="https://codepen.io/allan-medina/full/XWNmWXq" target="_blank" rel="noopener" class="btn btn-default">Visitar <i class="fas fa-arrow-right ml-1"></i></a>
                         </div>
-                        <br>
                     </div>
-                    <br>
-                    
-
-                    <div class="col-md-4 pl-md-0 mt-md-4 mt-0">
-                        <!-- price item -->
-                        <div class="price-item bg-white rounded shadow-dark text-center">
-                            <img src="images/dashboard.svg" width="130px" height="130px" alt="Regular" />
-                            <h2 class="plan">Dashboard Project
-			<br>
-                            <a href="https://codepen.io/allan-medina/full/vYgqWEy" class="btn btn-default">Visitar</a>
+                    <div class="col-md-4 d-flex">
+                        <div class="price-item neu-project bg-white rounded shadow-dark text-center">
+                            <div class="neu-inset project-thumb"><img src="images/dashboard.svg" alt="" /></div>
+                            <h3 class="plan">Dashboard Project</h3>
+                            <a href="https://codepen.io/allan-medina/full/vYgqWEy" target="_blank" rel="noopener" class="btn btn-default">Visitar <i class="fas fa-arrow-right ml-1"></i></a>
                         </div>
-			<br>
                     </div>
-		    <br>
-	
-		    <div class="col-md-4 pl-md-0 mt-md-4 mt-0">
-                        <!-- price item -->
-                        <div class="price-item bg-white rounded shadow-dark text-center">
-                            <img src="images/shop.svg" width="130px" height="130px" alt="Regular" />
-                            <h2 class="plan">Virtual store
-			<br>
-                            <a href="https://codepen.io/allan-medina/full/OJbWXgQ" class="btn btn-default">Visitar</a>
+                    <div class="col-md-4 d-flex">
+                        <div class="price-item neu-project bg-white rounded shadow-dark text-center">
+                            <div class="neu-inset project-thumb"><img src="images/shop.svg" alt="" /></div>
+                            <h3 class="plan">Virtual Store</h3>
+                            <a href="https://codepen.io/allan-medina/full/OJbWXgQ" target="_blank" rel="noopener" class="btn btn-default">Visitar <i class="fas fa-arrow-right ml-1"></i></a>
                         </div>
                     </div>
                 </div>
-                <br>
-                
 
             </div>
-
-            </div>
-
-        </section>
-
-
         </section>
 
         <!-- section contact -->
         <section id="contact">
-        
             <div class="container">
-            
-                <!-- section title -->
-                
-                    
-                    
-                <h2 class="section-title wow fadeInUp">Mi Contacto</h2>
+
+                <h2 class="section-title wow fadeInUp">Contacto</h2>
 
                 <div class="spacer" data-height="60"></div>
 
                 <div class="row">
 
-                    <div class="col-0">
-                        <!-- contact info -->
-                        
-                            
-                    <div align="center"
-			  
-                        <div align="center" class="contact-info">
-                        
-                        
-                            <h3 class="wow fadeInUp">Quiere comentar o tiene alguna duda ?!</h3>
-                            <p class="wow fadeInUp">¿Tiene algun proyecto que tenga en mente? 😊😀
+                    <div class="col-md-4">
+                        <div class="contact-info neu-contact-info">
+                            <h3 class="wow fadeInUp mt-0">¿Tiene algún proyecto en mente?</h3>
+                            <p class="wow fadeInUp">Escríbame sus dudas o comentarios y le responderé por WhatsApp lo antes posible. 😊</p>
+                            <ul class="neu-contact-list list-unstyled mb-0">
+                                <li><a href="https://wa.me/50497896227" target="_blank" rel="noopener"><span class="neu-icon"><i class="fab fa-whatsapp"></i></span>Escríbeme por WhatsApp</a></li>
+                                <li><span class="neu-icon"><i class="fas fa-map-marker-alt"></i></span>Honduras</li>
+                            </ul>
                         </div>
-		    </div>
-			    
+                        <div class="spacer d-md-none" data-height="30"></div>
+                    </div>
 
-			 
                     <div class="col-md-8">
-					<!-- Contact Form -->
-					<form id="contact-form" class="contact-form mt-6" method="post" action="https://formspree.io/f/{form_id}">
-						
-						<div class="messages"></div>
-						
-						<div class="row">
-							<div class="column col-md-6">
-								<!-- Name input -->
-								<div class="form-group">
-									<input type="text" class="form-control" name="InputName" id="InputName" placeholder="Su Nombre" required="required" data-error="Escribe tu nombre">
-									<div class="help-block with-errors"></div>
-								</div>
-							</div>
-							
-							
+                        <form id="contact-form" class="contact-form" method="post" action="#">
 
-							<div class="column col-md-12">
-								<!-- Email input -->
-								<div class="form-group">
-									<input type="text" class="form-control" id="InputSubject" name="InputSubject" placeholder="Asunto" required="required" data-error="El asunto es obligatorio.">
-									<div class="help-block with-errors"></div>
-								</div>
-							</div>
-					
-							<div class="column col-md-12">
-								<!-- Message textarea -->
-								<div class="form-group">
-									<textarea name="InputMessage" id="InputMessage" class="form-control" rows="5" placeholder="Mensaje" required="required" data-error="Mensaje requerido."></textarea>
-									<div class="help-block with-errors"></div>
-								</div>
-							</div>
-						</div>
+                            <div class="messages"></div>
 
-						<button type="submit" name="submit" id="submit" value="Submit" class="btn btn-default">Enviar Mensaje</button><!-- Send Button -->
+                            <div class="row">
+                                <div class="column col-md-6">
+                                    <div class="form-group">
+                                        <label class="sr-only" for="InputName">Su nombre</label>
+                                        <input type="text" class="form-control" name="InputName" id="InputName" placeholder="Su nombre" required="required" data-error="Escriba su nombre.">
+                                        <div class="help-block with-errors"></div>
+                                    </div>
+                                </div>
+                                <div class="column col-md-6">
+                                    <div class="form-group">
+                                        <label class="sr-only" for="InputSubject">Asunto</label>
+                                        <input type="text" class="form-control" id="InputSubject" name="InputSubject" placeholder="Asunto" required="required" data-error="El asunto es obligatorio.">
+                                        <div class="help-block with-errors"></div>
+                                    </div>
+                                </div>
+                                <div class="column col-md-12">
+                                    <div class="form-group">
+                                        <label class="sr-only" for="InputMessage">Mensaje</label>
+                                        <textarea name="InputMessage" id="InputMessage" class="form-control" rows="5" placeholder="Mensaje" required="required" data-error="El mensaje es obligatorio."></textarea>
+                                        <div class="help-block with-errors"></div>
+                                    </div>
+                                </div>
+                            </div>
 
-					</form>
-					<!-- Contact Form end -->
-				</div>
-		    
+                            <button type="submit" name="submit" id="submit" value="Submit" class="btn btn-default"><i class="fab fa-whatsapp mr-2"></i>Enviar por WhatsApp</button>
+
+                        </form>
+                    </div>
+
                 </div>
 
             </div>
-
         </section>
-        
 
-    <div class="spacer" data-height="96"></div>
-	<div align="center"
-        
-        	<p>Copyright © 2025<br> Design by Allan Medina. AM SISTEMAS</p>
-	</div>
-       
+        <!-- footer -->
+        <footer class="neu-footer">
+            <div class="container">
+                <div class="neu-footer-inner rounded">
+                    <p class="mb-0">&copy; <span class="js-year">2025</span> Allan Medina · AM SISTEMAS</p>
+                    <ul class="social-icons neu-social neu-social-sm list-inline mb-0">
+                        <li class="list-inline-item"><a href="https://facebook.com/allanmedina123" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li class="list-inline-item"><a href="https://www.linkedin.com/in/medina369allan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li class="list-inline-item"><a href="https://github.com/Medinaallan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                        <li class="list-inline-item"><a href="https://codepen.io/allan-medina" target="_blank" rel="noopener" aria-label="CodePen"><i class="fab fa-codepen"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
 
     </main>
 
     <!-- Go to top button -->
-    <a href="javascript:" id="return-to-top"><i class="fas fa-arrow-up"></i></a>
+    <a href="javascript:" id="return-to-top" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></a>
 
     <!-- SCRIPTS -->
     <script src="js/jquery-1.12.3.min.js"></script>
@@ -674,15 +543,10 @@
     <script src="js/parallax.min.js"></script>
     <script src="js/jquery.magnific-popup.min.js"></script>
     <script src="js/custom.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.querySelectorAll('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    </script>
 
-    
-
-
-</body> 
-
-<script src="js/script.js"></script>
-    
-
-
+</body>
 </html>
-
