@@ -1,22 +1,23 @@
 /*=================================================================*/
-/*  NEUMORPH — capa de mejoras visuales sobre style.css
-/*  Unifica el sistema de sombras, corrige contrastes y hace que
-/*  todos los componentes compartan el mismo lenguaje neumórfico.
+/*  NEUMORPH — capa de diseño sobre style.css
+/*  Criterio: paleta neutra + un solo color de acento.
+/*  El relieve neumórfico se reserva para las superficies principales
+/*  (tarjetas, avatar y campos del formulario); el resto es plano.
 /*=================================================================*/
 
 :root {
   --neu-bg: #e0e5ec;
-  --neu-light: rgba(255, 255, 255, 0.85);
-  --neu-dark: rgba(163, 177, 198, 0.65);
-  --neu-raised: 9px 9px 18px var(--neu-dark), -9px -9px 18px var(--neu-light);
-  --neu-raised-sm: 5px 5px 10px var(--neu-dark), -5px -5px 10px var(--neu-light);
-  --neu-raised-hover: 14px 14px 26px var(--neu-dark), -14px -14px 26px var(--neu-light);
-  --neu-inset: inset 6px 6px 12px var(--neu-dark), inset -6px -6px 12px var(--neu-light);
-  --neu-inset-sm: inset 3px 3px 6px var(--neu-dark), inset -3px -3px 6px var(--neu-light);
-  --accent: #FF4C60;
-  --ink: #3a3858;
-  --ink-soft: #5E5C7F;
-  --radius: 22px;
+  --neu-light: rgba(255, 255, 255, 0.75);
+  --neu-dark: rgba(163, 177, 198, 0.5);
+  --neu-raised: 8px 8px 18px var(--neu-dark), -8px -8px 18px var(--neu-light);
+  --neu-raised-hover: 11px 11px 24px var(--neu-dark), -11px -11px 24px var(--neu-light);
+  --neu-inset: inset 4px 4px 9px var(--neu-dark), inset -4px -4px 9px var(--neu-light);
+  --accent: #E5484D;
+  --ink: #2f2e45;
+  --ink-soft: #5c5b74;
+  --muted: #8a8aa3;
+  --line: rgba(47, 46, 69, 0.1);
+  --radius: 18px;
 }
 
 html { scroll-behavior: smooth; }
@@ -26,12 +27,13 @@ body {
   background-color: var(--neu-bg);
 }
 
-/* La regla global img{max-width:200px} rompía imágenes; se limita al contenedor */
+/* La regla global img{max-width:200px} rompía imágenes */
 img { max-width: 100%; height: auto; }
 
-h1, h2, h3, h4, h5, h6 { color: var(--ink); }
-
-::selection { background: var(--accent); color: #fff; }
+h1, h2, h3, h4, h5, h6 { color: var(--ink); letter-spacing: -0.2px; }
+a { color: var(--accent); }
+a:hover { color: var(--ink); }
+::selection { background: var(--ink); color: #fff; }
 
 a:focus-visible,
 .btn:focus-visible,
@@ -41,7 +43,20 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-/* ---------- Sombras base unificadas ---------- */
+/* ---------- Quitar relieve de textos (era lo más recargado) ---------- */
+.section-title,
+section.home.light .intro h1,
+header.desktop-header-1.light .vertical-menu li .nav-link.active,
+.timeline .content h3,
+.price-item h2.plan,
+.fact-item .number em,
+.skill-item .skill-info h4,
+.contact-info h3,
+.service-box h3 {
+  text-shadow: none !important;
+}
+
+/* ---------- Superficies en relieve (solo las principales) ---------- */
 .shadow-dark,
 .shadow-blue,
 .shadow-pink,
@@ -50,92 +65,72 @@ button:focus-visible {
 }
 .rounded { border-radius: var(--radius) !important; }
 
-/* ---------- Títulos de sección: relieve más sutil y legible ---------- */
-.section-title {
-  color: var(--ink);
-  text-shadow: 2px 2px 3px rgba(163, 177, 198, 0.55), -2px -2px 3px rgba(255, 255, 255, 0.9);
-}
+/* ---------- Títulos de sección ---------- */
+.section-title { font-size: 32px; color: var(--ink); }
+.section-title:before { opacity: .6; }
 .section-title:after {
   content: "";
   display: block;
-  width: 56px;
-  height: 6px;
-  margin-top: 14px;
-  border-radius: 6px;
+  width: 40px;
+  height: 3px;
+  margin-top: 12px;
+  border-radius: 3px;
   background: var(--accent);
-  box-shadow: var(--neu-raised-sm);
 }
 
-.timeline .content h3,
-.price-item h2.plan,
-.price-item h3.plan,
-.fact-item .number em {
-  text-shadow: none;
-}
-
-/* ---------- Header lateral ---------- */
-header.desktop-header-1.light { border-right: 0; }
-@media (min-width: 992px) {
-  header.desktop-header-1.light { box-shadow: 6px 0 18px rgba(163, 177, 198, 0.35); }
-}
-header.desktop-header-1 .site-logo img { max-width: 180px; }
+/* ---------- Header lateral (plano) ---------- */
+header.desktop-header-1.light { border-right: 1px solid var(--line); }
+header.desktop-header-1 .site-logo img { max-width: 170px; }
 header.desktop-header-1 .vertical-menu { margin: 70px 0 40px; width: 100%; }
-header.desktop-header-1 .vertical-menu li { padding: 6px 0; }
+header.desktop-header-1 .vertical-menu li { padding: 4px 0; }
 header.desktop-header-1.light .vertical-menu li a.nav-link {
   display: flex;
   align-items: center;
-  padding: 12px 16px;
-  border-radius: 14px;
-  transition: box-shadow .25s ease, color .25s ease;
+  padding: 9px 0 9px 14px;
+  border-left: 2px solid transparent;
+  font-weight: 500;
+  color: var(--ink-soft);
+  transition: color .2s ease, border-color .2s ease;
 }
-header.desktop-header-1.light .vertical-menu li a.nav-link:hover {
-  box-shadow: var(--neu-raised-sm);
-}
+header.desktop-header-1.light .vertical-menu li i { color: var(--muted); margin-right: 14px; }
+header.desktop-header-1.light .vertical-menu li a.nav-link:hover { color: var(--ink); }
 header.desktop-header-1.light .vertical-menu li .nav-link.active {
-  text-shadow: none;
-  box-shadow: var(--neu-inset-sm);
+  color: var(--ink);
+  font-weight: 700;
+  border-left-color: var(--accent);
 }
-header.desktop-header-1 .vertical-menu li i { margin-right: 14px; }
-header.desktop-header-1 .footer .copyright {
-  font-size: 13px;
-  color: #8B88B1;
-}
+header.desktop-header-1.light .vertical-menu li .nav-link.active i { color: var(--accent); }
+header.desktop-header-1 .footer .copyright { font-size: 12px; color: var(--muted); }
 
 /* Header móvil */
 header.mobile-header-1.light {
-  box-shadow: 0 6px 16px rgba(163, 177, 198, 0.45);
+  border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
   z-index: 10;
 }
 header.mobile-header-1 .menu-icon button {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--neu-raised-sm);
 }
 header.mobile-header-1 .menu-icon span,
 header.mobile-header-1 .menu-icon span:before,
-header.mobile-header-1 .menu-icon span:after { width: 20px; height: 3px; }
-header.mobile-header-1 .menu-icon span:before { top: -7px; }
-header.mobile-header-1 .menu-icon span:after { top: 7px; }
-header.mobile-header-1 .site-logo a {
-  color: var(--ink);
-  font-size: 18px;
-  font-weight: 400;
-}
-header.mobile-header-1 .site-logo a strong { color: var(--accent); }
+header.mobile-header-1 .menu-icon span:after { width: 20px; height: 2px; background: var(--ink) !important; }
+header.mobile-header-1 .menu-icon span:before { top: -6px; }
+header.mobile-header-1 .menu-icon span:after { top: 6px; }
+header.mobile-header-1 .site-logo a { color: var(--ink); font-size: 17px; font-weight: 400; }
+header.mobile-header-1 .site-logo a strong { font-weight: 700; }
 
 /* ---------- Hero ---------- */
 .neu-avatar {
-  width: 190px;
-  height: 190px;
+  width: 180px;
+  height: 180px;
   margin: 0 auto;
   border-radius: 50%;
-  padding: 10px;
+  padding: 8px;
   background: var(--neu-bg);
   box-shadow: var(--neu-raised);
 }
@@ -145,61 +140,48 @@ header.mobile-header-1 .site-logo a strong { color: var(--accent); }
   object-fit: cover;
   object-position: top;
   border-radius: 50%;
-  box-shadow: var(--neu-inset);
 }
-.neu-avatar-sm { width: 170px; height: 170px; }
+.neu-avatar-sm { width: 160px; height: 160px; }
 
-section.home .intro h1 { font-size: 44px; letter-spacing: -0.5px; }
+section.home .intro h1 { font-size: 44px; color: var(--ink) !important; }
 section.home .intro .intro-role {
   font-size: 18px;
   color: var(--ink-soft);
   min-height: 30px;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
 }
 section.home .intro .text-rotating {
-  color: var(--accent);
+  color: var(--ink);
   font-size: inherit !important;
   font-weight: 500;
   display: inline-block;
 }
 
-/* Iconos sociales como botones neumórficos */
-.neu-social { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+/* Iconos sociales: planos, sin botón */
+.neu-social { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
 .neu-social li.list-inline-item { margin: 0 !important; }
 .neu-social li a,
 section.home.light .social-icons li a {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 19px;
-  color: var(--ink);
-  background: var(--neu-bg);
-  box-shadow: var(--neu-raised-sm);
-  transition: box-shadow .25s ease, color .25s ease, transform .25s ease;
+  font-size: 18px;
+  color: var(--muted);
+  transition: color .2s ease;
 }
-.neu-social li a:hover { box-shadow: var(--neu-inset-sm); transform: translateY(1px); }
-.neu-social li a:active { box-shadow: var(--neu-inset); }
-.social-icons li:nth-child(1) a:hover { color: #1877F2 !important; }
-.social-icons li:nth-child(2) a:hover { color: #0A66C2 !important; }
-.social-icons li:nth-child(3) a:hover { color: #181717 !important; }
-.social-icons li:nth-child(4) a:hover { color: #47CF73 !important; }
-.neu-social-sm li a { width: 40px; height: 40px; font-size: 15px; }
+.social-icons li a:hover,
+.social-icons li:nth-child(n) a:hover { color: var(--ink) !important; }
+.neu-social-sm li a { font-size: 15px; }
 
 .intro-actions {
-  margin-top: 34px;
+  margin-top: 30px;
   display: flex;
-  gap: 18px;
+  gap: 14px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
 /* ---------- Botones ---------- */
 .btn {
-  border-radius: 30px;
-  padding: 12px 28px;
+  border-radius: 12px;
+  padding: 11px 26px;
   font-weight: 500;
   font-size: 15px;
   border: 0;
@@ -207,177 +189,126 @@ section.home.light .social-icons li a {
 .btn-default {
   background: var(--accent);
   color: #fff;
-  box-shadow: 6px 6px 14px rgba(255, 76, 96, 0.35), -6px -6px 14px var(--neu-light);
-  transition: box-shadow .25s ease, transform .25s ease;
+  box-shadow: 4px 4px 10px rgba(163, 177, 198, 0.6), -4px -4px 10px var(--neu-light);
+  transition: background .2s ease, box-shadow .2s ease;
 }
 .btn-default:hover,
-.btn-default:focus { color: #fff; animation: none; transform: translateY(-2px);
-  box-shadow: 9px 9px 18px rgba(255, 76, 96, 0.4), -9px -9px 18px var(--neu-light); }
-.btn-default:active {
-  transform: translateY(0);
-  box-shadow: inset 4px 4px 8px rgba(160, 30, 45, 0.45), inset -4px -4px 8px rgba(255, 140, 150, 0.45);
-}
-.btn-neu {
+.btn-default:focus { color: #fff; background: #d63c42; animation: none; }
+.btn-default:active { box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.2); }
+.btn-ghost {
   color: var(--ink);
-  background: var(--neu-bg);
-  box-shadow: var(--neu-raised-sm);
-  transition: box-shadow .25s ease, color .25s ease;
+  background: transparent;
+  border: 1px solid rgba(47, 46, 69, 0.25);
+  transition: border-color .2s ease, color .2s ease;
 }
-.btn-neu:hover { color: var(--accent); box-shadow: var(--neu-raised); }
-.btn-neu:active { box-shadow: var(--neu-inset-sm); }
+.btn-ghost:hover { color: var(--ink); border-color: var(--ink); }
 
-/* ---------- Superficies hundidas reutilizables ---------- */
-.neu-inset {
-  background: var(--neu-bg);
-  border-radius: var(--radius);
-  box-shadow: var(--neu-inset);
-}
-.neu-chip {
-  display: inline-block;
-  padding: 6px 16px;
-  border-radius: 20px;
-  font-size: 13px;
+.link-arrow {
   font-weight: 500;
-  color: var(--accent);
-  box-shadow: var(--neu-inset-sm);
+  font-size: 15px;
+  color: var(--ink);
 }
-.neu-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent);
-  box-shadow: var(--neu-raised-sm);
-  margin-right: 14px;
-  flex-shrink: 0;
+.link-arrow i { font-size: 12px; margin-left: 6px; transition: transform .2s ease; }
+.link-arrow:hover { color: var(--accent); }
+.link-arrow:hover i { transform: translateX(3px); }
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
-/* ---------- Skills: barras con canal hundido ---------- */
+/* ---------- Skills ---------- */
 .progress {
-  height: 10px;
-  padding: 2px;
-  background: var(--neu-bg);
-  box-shadow: var(--neu-inset-sm);
-  border-radius: 10px;
+  height: 6px;
+  padding: 0;
+  background: rgba(47, 46, 69, 0.08);
+  box-shadow: none;
+  border-radius: 6px;
 }
-.progress-bar { border-radius: 8px; }
-.skill-item .skill-info h4 { font-size: 15px; text-shadow: none; }
-.skill-item .skill-info span { color: #8B88B1; font-size: 13px; }
+.progress-bar { border-radius: 6px; }
+.skill-item .skill-info h4 { font-size: 15px; font-weight: 500; }
+.skill-item .skill-info span { color: var(--muted); font-size: 13px; }
 
-/* ---------- Datos (facts) ---------- */
+/* ---------- Datos: planos, separados por líneas ---------- */
 .neu-fact {
   display: flex;
   align-items: center;
-  padding: 22px 26px;
-  border-radius: var(--radius);
-  box-shadow: var(--neu-raised);
+  padding: 10px 0;
 }
 .neu-fact .icon {
   float: none;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   font-size: 26px;
-  color: var(--accent);
-  box-shadow: var(--neu-inset);
+  color: var(--muted);
   flex-shrink: 0;
 }
-.neu-fact .details { margin-left: 20px; }
-.neu-fact .number { font-size: 32px; color: var(--ink); }
+.neu-fact .details { margin-left: 18px; }
+.neu-fact .number { font-size: 30px; color: var(--ink); }
+.neu-fact p { color: var(--muted); font-size: 14px; }
+@media (min-width: 768px) {
+  .row > [class*="col-md-4"] + [class*="col-md-4"] .neu-fact { border-left: 1px solid var(--line); padding-left: 30px; }
+}
 
 /* ---------- Emprendimiento ---------- */
-.business-logo {
-  padding: 26px;
-  display: inline-block;
-}
-.business-logo img { max-width: 190px; }
-.business-card h3 { font-size: 26px; }
+.business-logo img { max-width: 170px; }
+.business-card h3 { font-size: 24px; margin-top: 8px !important; }
 
-/* ---------- Servicios: tarjetas neumórficas con acento de color ---------- */
+/* ---------- Servicios ---------- */
 .neu-service {
   width: 100%;
   margin-bottom: 30px;
   background: var(--neu-bg) !important;
   color: var(--ink-soft);
   box-shadow: var(--neu-raised);
-  position: relative;
-  overflow: hidden;
-  transition: box-shadow .3s ease, transform .3s ease;
+  transform: none !important;
+  transition: box-shadow .3s ease;
 }
-.neu-service:before {
-  content: "";
-  position: absolute;
-  top: 0; left: 24px; right: 24px;
-  height: 4px;
-  border-radius: 0 0 4px 4px;
-  background: var(--accent);
-}
-.neu-service:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--neu-raised-hover);
-}
-.neu-service h3 { font-size: 19px; color: var(--ink); }
-.neu-service p { font-size: 15px; }
+.neu-service:hover { box-shadow: var(--neu-raised-hover); }
+.neu-service h3 { font-size: 17px; font-weight: 700; color: var(--ink); }
+.neu-service p { font-size: 14px; line-height: 1.65; }
 .neu-service .service-icon {
-  width: 128px;
-  height: 128px;
-  margin: 6px auto 24px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: var(--neu-inset);
-  overflow: hidden;
-}
-.neu-service .service-icon img {
-  max-width: 74px;
-  max-height: 74px;
-  margin: 0;
-  border-radius: 10px;
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 18px;
+  line-height: 1;
 }
 
 /* ---------- Timeline ---------- */
-.timeline .content h3 { font-size: 18px; color: var(--ink); }
+.timeline .content h3 { font-size: 17px; color: var(--ink); }
 .timeline .content .time {
-  display: inline-block;
-  padding: 2px 12px;
-  border-radius: 12px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-  color: var(--accent);
-  box-shadow: var(--neu-inset-sm);
+  color: var(--muted);
 }
-.timeline span.line { opacity: .35; }
+.timeline .content p { font-size: 15px; }
+.timeline span.line { background-color: var(--line); }
+.timeline.edu .timeline-container::after,
+.timeline.exp .timeline-container::after { color: var(--muted); font-size: 20px; }
 
 /* ---------- Proyectos ---------- */
 .neu-project {
   width: 100%;
-  padding: 30px 24px !important;
+  padding: 28px !important;
   margin-bottom: 30px;
-  transition: box-shadow .3s ease, transform .3s ease;
+  text-align: left;
+  transition: box-shadow .3s ease;
 }
-.neu-project:hover { transform: translateY(-6px); box-shadow: var(--neu-raised-hover) !important; }
+.neu-project:hover { box-shadow: var(--neu-raised-hover) !important; }
 .project-thumb {
-  width: 150px;
-  height: 150px;
-  margin: 0 auto 22px;
-  border-radius: 50% !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 18px;
+  line-height: 1;
 }
-.project-thumb img { max-width: 88px; max-height: 88px; }
-.neu-project h3.plan { font-size: 20px; margin: 0 0 18px; color: var(--ink); }
+.neu-project h3.plan { font-size: 18px; margin: 0 0 14px; color: var(--ink); }
 
 /* ---------- Contacto ---------- */
 .neu-contact-info h3 { font-size: 22px; }
 .neu-contact-info { background: none; }
-.neu-contact-list li { margin-top: 18px; }
+.neu-contact-list li { margin-top: 14px; }
 .neu-contact-list li,
 .neu-contact-list li a {
   display: flex;
@@ -386,46 +317,52 @@ section.home.light .social-icons li a {
   font-weight: 500;
 }
 .neu-contact-list li a:hover { color: var(--accent); }
+.neu-icon {
+  width: 22px;
+  margin-right: 10px;
+  color: var(--muted);
+  text-align: center;
+}
 
-/* Campos de formulario hundidos (patrón neumórfico de entrada) */
+/* Campos hundidos: el único lugar donde se usa el efecto inset */
 .form-control,
 .form-control:focus {
-  height: 56px;
-  padding: 10px 24px;
-  border-radius: 18px;
+  height: 54px;
+  padding: 10px 22px;
+  border-radius: 14px;
   background: var(--neu-bg);
   box-shadow: var(--neu-inset) !important;
-  transition: box-shadow .25s ease;
+  transition: box-shadow .2s ease;
 }
-.form-control:focus {
-  box-shadow: var(--neu-inset), 0 0 0 2px rgba(255, 76, 96, 0.35) !important;
-}
+.form-control:focus { box-shadow: var(--neu-inset), 0 0 0 1px rgba(47, 46, 69, 0.3) !important; }
 textarea.form-control { height: auto; min-height: 150px; resize: vertical; padding-top: 16px; }
-.form-control::placeholder { color: #9a98bb; }
-.help-block.with-errors { color: var(--accent); font-size: 13px; padding-left: 16px; }
+.form-control::placeholder { color: #9a9ab2; }
+.help-block.with-errors { color: var(--accent); font-size: 13px; padding-left: 14px; }
 
-/* ---------- Footer ---------- */
-.neu-footer { padding: 90px 0 50px; }
+/* ---------- Footer plano ---------- */
+.neu-footer { padding: 90px 0 40px; }
 .neu-footer-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 18px;
-  padding: 22px 30px;
-  box-shadow: var(--neu-raised);
-  font-size: 14px;
+  gap: 16px;
+  padding: 24px 0 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0 !important;
+  font-size: 13px;
+  color: var(--muted);
 }
 
 /* ---------- Volver arriba ---------- */
 #return-to-top {
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   background: var(--neu-bg);
-  box-shadow: var(--neu-raised-sm);
+  box-shadow: 4px 4px 10px var(--neu-dark), -4px -4px 10px var(--neu-light);
 }
 #return-to-top i {
-  color: var(--accent);
+  color: var(--ink);
   left: 0;
   top: 0;
   width: 100%;
@@ -434,27 +371,22 @@ textarea.form-control { height: auto; min-height: 150px; resize: vertical; paddi
   align-items: center;
   justify-content: center;
 }
-#return-to-top:hover { background: var(--neu-bg); box-shadow: var(--neu-inset-sm); }
+#return-to-top:hover { background: var(--neu-bg); }
+#return-to-top:hover i { color: var(--accent); }
 
 /* ---------- Ratón de scroll ---------- */
-.scroll-down.light .mouse {
-  border: 0;
-  width: 24px;
-  height: 38px;
-  box-shadow: var(--neu-inset-sm);
-}
-.scroll-down.light .mouse .wheel { background: var(--accent); }
+.scroll-down.light .mouse { border: 1.5px solid var(--muted); }
+.scroll-down.light .mouse .wheel { background: var(--muted); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 991px) {
   section.home .intro h1 { font-size: 36px; }
-  .neu-avatar { width: 160px; height: 160px; }
+  .neu-avatar { width: 150px; height: 150px; }
 }
 @media (max-width: 576px) {
   section { padding-top: 80px; }
-  .section-title { font-size: 30px; }
+  .section-title { font-size: 28px; }
   .neu-footer-inner { justify-content: center; text-align: center; }
-  .neu-fact { padding: 18px 20px; }
   .padding-30 { padding: 24px; }
 }
 
@@ -462,3 +394,6 @@ textarea.form-control { height: auto; min-height: 150px; resize: vertical; paddi
   html { scroll-behavior: auto; }
   *, *:before, *:after { transition: none !important; animation: none !important; }
 }
+
+/* Morphext envuelve cada frase en otro span */
+section.home .intro .text-rotating span { font-size: inherit !important; color: inherit !important; }
